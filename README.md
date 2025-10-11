@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hola 👋
+- 🔭 Actualmente trato de desarrollar mis habilidades en el desarrollo de software
+- 🌱 Estoy estudiando Ing. en TICs en el ITR
 
 <!--
 **n-ambesp/n-ambesp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
